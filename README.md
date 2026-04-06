@@ -4,6 +4,12 @@ A modern and responsive finance dashboard built using React, Zustand, Tailwind C
 
 ---
 
+## 🌐 Live Demo
+
+🔗 https://finance-dashboard-9nhg9lvps-anandsundrams-projects.vercel.app/
+
+---
+
 ## 🚀 Features
 
 - 📊 Interactive charts (Line & Pie)
@@ -11,7 +17,7 @@ A modern and responsive finance dashboard built using React, Zustand, Tailwind C
 - 🔍 Filter transactions (category, type, search)
 - 🌙 Dark mode support
 - 👤 Role-based UI (Admin/User)
-- 📱 Responsive design
+- 📱 Fully responsive design
 
 ---
 
@@ -24,16 +30,11 @@ A modern and responsive finance dashboard built using React, Zustand, Tailwind C
 
 ---
 
+
 ## ⚙️ Installation
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/Finance-Dashboard.git
+git clone https://github.com/AnandSundram/Finance-Dashboard.git
 cd Finance-Dashboard
 npm install
 npm run dev
-
----
-
-## 🌐 Live Demo
-
-https://your-vercel-link.vercel.app

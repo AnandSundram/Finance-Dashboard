@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "date": "2026-04-01",
+    "amount": 2500,
+    "category": "Salary",
+    "type": "Income"
+  },
+  {
+    "id": 2,
+    "date": "2026-04-02",
+    "amount": 150,
+    "category": "Groceries",
+    "type": "Expense"
+  },
+  {
+    "id": 3,
+    "date": "2026-04-03",
+    "amount": 60,
+    "category": "Transport",
+    "type": "Expense"
+  },
+  {
+    "id": 4,
+    "date": "2026-04-03",
+    "amount": 120,
+    "category": "Utilities",
+    "type": "Expense"
+  },
+  {
+    "id": 5,
+    "date": "2026-04-04",
+    "amount": 300,
+    "category": "Freelance",
+    "type": "Income"
+  },
+  {
+    "id": 6,
+    "date": "2026-04-05",
+    "amount": 80,
+    "category": "Dining",
+    "type": "Expense"
+  },
+  {
+    "id": 7,
+    "date": "2026-04-06",
+    "amount": 200,
+    "category": "Shopping",
+    "type": "Expense"
+  },
+  {
+    "id": 8,
+    "date": "2026-04-07",
+    "amount": 100,
+    "category": "Investment",
+    "type": "Income"
+  }
+]

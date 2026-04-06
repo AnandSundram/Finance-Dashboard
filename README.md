@@ -31,3 +31,9 @@ git clone https://github.com/YOUR_USERNAME/Finance-Dashboard.git
 cd Finance-Dashboard
 npm install
 npm run dev
+
+---
+
+## 🌐 Live Demo
+
+https://your-vercel-link.vercel.app
